@@ -1,0 +1,23 @@
+{
+    "name": "developer-portfolio",
+    "version": "1.0.0",
+    "description": "Zero-dependency Single Page Application (SPA) portfolio built with Vanilla JS, HTML5, and CSS3 featuring physics-based animations.",
+    "scripts": {
+        "start": "python -m http.server 8000",
+        "deploy": "vercel --prod"
+    },
+    "keywords": [
+        "portfolio",
+        "spa",
+        "vanilla-js",
+        "no-framework",
+        "css-animations",
+        "interactive",
+        "physics-engine",
+        "black-hole",
+        "developer-tools"
+    ],
+    "author": "Ahmad Faizal",
+    "license": "MIT",
+    "private": true
+}
